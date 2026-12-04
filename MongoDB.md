@@ -3,20 +3,6 @@
 Copy a template, replace everything inside `<angle brackets>` with your own data, and run it.
 Each template is followed by an **Example** taken from your assignments (Movie and Company databases), and the last section shows how to **mix and match** several functions in one query.
 
-**Placeholder key**
-
-| Placeholder | Meaning |
-|---|---|
-| `<db>` | database name |
-| `<collection>` | collection name |
-| `<field>` | a field name (use `"parent.child"` for embedded fields) |
-| `<value>` | a value (string in quotes, number without) |
-| `<n>` | a number |
-| `<date>` | date as `"YYYY-MM-DD"` |
-| `<array>` | an array index, e.g. `0` |
-
----
-
 ## Table of Contents
 
 1. [Database and Collections](#1-database-and-collections)
